@@ -1,5 +1,5 @@
-<!-- RSYN Wealth Management — ver1.0 -->
 <!DOCTYPE html>
+<!-- RSYN Wealth Management — wealth-management.html (ver1.2) -->
 <html lang="en">
 <head>
 <meta charset="UTF-8">
@@ -9,7 +9,7 @@
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="RSYN COMMERCIAL L.L.C">
 <meta property="og:title" content="Wealth Management | RSYN Commercial L.L.C">
-<meta property="og:description" content="Discretionary mandates, rule-based risk overlay, and private wealth structuring for high-net-worth investors and family offices.">
+<meta property="og:description" content="Fundamental valuation, precision technical timing and disciplined risk management: equity research, a Learning Centre and a weekly earnings newsletter.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
@@ -133,109 +133,63 @@
 
   /* ---- hero ---- */
   .wm-hero{position:relative;padding:168px 0 90px;overflow:hidden;border-bottom:1px solid var(--line);}
-  .wm-glow{
-    position:absolute;top:-220px;left:50%;transform:translateX(-50%);
-    width:900px;height:560px;
-    background:radial-gradient(ellipse at center, rgba(204,153,51,0.14) 0%, rgba(204,153,51,0) 70%);
-    pointer-events:none;z-index:0;
-  }
+  .wm-glow{position:absolute;top:-220px;left:50%;transform:translateX(-50%);width:900px;height:560px;background:radial-gradient(ellipse at center, rgba(204,153,51,0.14) 0%, rgba(204,153,51,0) 70%);pointer-events:none;z-index:0;}
   .wm-hero-inner{position:relative;z-index:1;max-width:760px;}
-  .wm-badge{
-    display:inline-flex;align-items:center;gap:9px;
-    border:1px solid var(--bronze-dim);border-radius:999px;
-    padding:8px 18px;font-size:12.5px;color:var(--bronze);
-    margin-bottom:30px;
-    opacity:0;animation:rise .8s ease forwards .1s;
-  }
-  .wm-h1{
-    font-family:'Cormorant Garamond',serif;font-weight:600;
-    font-size:clamp(36px,5vw,54px);line-height:1.1;color:var(--ink);
-    opacity:0;animation:rise .8s ease forwards .25s;
-  }
+  .wm-badge{display:inline-flex;align-items:center;gap:9px;border:1px solid var(--bronze-dim);border-radius:999px;padding:8px 18px;font-size:12.5px;color:var(--bronze);margin-bottom:30px;opacity:0;animation:rise .8s ease forwards .1s;}
+  .wm-h1{font-family:'Cormorant Garamond',serif;font-weight:600;font-size:clamp(36px,5vw,54px);line-height:1.1;color:var(--ink);opacity:0;animation:rise .8s ease forwards .25s;}
   .wm-h1 em{font-style:normal;color:var(--bronze);}
-  .wm-sub{
-    margin-top:26px;font-size:16px;color:var(--ink-dim);max-width:600px;line-height:1.75;
-    opacity:0;animation:rise .8s ease forwards .4s;
-  }
-  .wm-hero-cta{
-    display:flex;gap:16px;flex-wrap:wrap;margin-top:40px;
-    opacity:0;animation:rise .8s ease forwards .55s;
-  }
-  .wm-metrics{
-    display:grid;grid-template-columns:repeat(4,1fr);gap:30px;
-    margin-top:76px;padding-top:34px;border-top:1px solid var(--line);
-    opacity:0;animation:rise .8s ease forwards .7s;
-  }
+  .wm-sub{margin-top:26px;font-size:16px;color:var(--ink-dim);max-width:600px;line-height:1.75;opacity:0;animation:rise .8s ease forwards .4s;}
+  .wm-hero-cta{display:flex;gap:16px;flex-wrap:wrap;margin-top:40px;opacity:0;animation:rise .8s ease forwards .55s;}
+  .wm-metrics{display:grid;grid-template-columns:repeat(4,1fr);gap:30px;margin-top:76px;padding-top:34px;border-top:1px solid var(--line);opacity:0;animation:rise .8s ease forwards .7s;}
   @media(max-width:760px){.wm-metrics{grid-template-columns:repeat(2,1fr);row-gap:34px;}}
   .wm-metric-val{font-family:'Cormorant Garamond',serif;font-size:clamp(22px,2.4vw,28px);color:var(--ink);}
   .wm-metric-label{font-size:12.5px;color:var(--ink-faint);margin-top:6px;line-height:1.4;}
 
-  /* ---- overview comparison cards ---- */
-  .wm-compare{display:grid;grid-template-columns:1fr 1fr;gap:28px;margin-top:56px;}
-  @media(max-width:820px){.wm-compare{grid-template-columns:1fr;}}
-  .wm-card{
-    border:1px solid var(--line);border-radius:6px;
-    padding:38px;position:relative;
-    display:flex;flex-direction:column;justify-content:space-between;
-  }
-  .wm-card.highlight{border-color:var(--bronze-dim);background:var(--bg-2);}
-  .wm-card-tag{
-    position:absolute;top:30px;right:30px;
-    font-size:11px;color:var(--bronze);border:1px solid var(--bronze-dim);
-    padding:5px 12px;border-radius:999px;
-  }
-  .wm-card-title{font-family:'Cormorant Garamond',serif;font-size:22px;font-weight:600;color:var(--ink);margin-bottom:12px;}
-  .wm-card-desc{font-size:14.5px;color:var(--ink-dim);line-height:1.7;margin-bottom:24px;}
-  .wm-check-list{list-style:none;display:flex;flex-direction:column;gap:13px;}
-  .wm-check-list li{display:flex;align-items:flex-start;gap:11px;font-size:14px;color:var(--ink-dim);line-height:1.5;}
-  .wm-check-list svg{flex:none;margin-top:2px;stroke:var(--bronze);}
-  .wm-card-foot{margin-top:28px;padding-top:22px;border-top:1px solid var(--line);font-size:12px;color:var(--ink-faint);}
-  .wm-card.highlight .wm-card-foot{color:var(--bronze);}
+  /* ---- analytical edge: three pillars ---- */
+  .wm-pillars{display:grid;grid-template-columns:repeat(3,1fr);gap:26px;margin-top:56px;}
+  @media(max-width:900px){.wm-pillars{grid-template-columns:1fr;}}
+  .wm-pillar{border:1px solid var(--line);border-radius:6px;padding:34px;transition:border-color .3s ease;}
+  .wm-pillar:hover{border-color:var(--bronze-dim);}
+  .wm-pillar-icon{width:42px;height:42px;border-radius:8px;border:1px solid var(--bronze-dim);display:flex;align-items:center;justify-content:center;margin-bottom:22px;}
+  .wm-pillar-icon svg{stroke:var(--bronze);}
+  .wm-pillar-title{font-family:'Cormorant Garamond',serif;font-size:22px;font-weight:600;color:var(--ink);margin-bottom:12px;line-height:1.2;}
+  .wm-pillar-desc{font-size:14px;color:var(--ink-dim);line-height:1.75;}
 
-  /* ---- mandates ---- */
-  .wm-mandates{display:grid;grid-template-columns:repeat(3,1fr);gap:26px;margin-top:56px;}
-  @media(max-width:900px){.wm-mandates{grid-template-columns:1fr;}}
-  .wm-mandate-card{border:1px solid var(--line);border-radius:6px;padding:34px;transition:border-color .3s ease;}
-  .wm-mandate-card:hover{border-color:var(--bronze-dim);}
-  .wm-mandate-title{font-family:'Cormorant Garamond',serif;font-size:20px;color:var(--ink);margin-bottom:12px;}
-  .wm-mandate-desc{font-size:14px;color:var(--ink-dim);line-height:1.7;margin-bottom:20px;}
-  .wm-mandate-tag{font-size:12px;color:var(--bronze);display:inline-flex;align-items:center;gap:7px;}
+  /* ---- research architecture ---- */
+  .wm-bg2{background:var(--bg-2);}
+  .wm-cats{margin-top:56px;border-top:1px solid var(--line);}
+  .wm-cat{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:56px;padding:44px 0;border-bottom:1px solid var(--line);}
+  .wm-cat:last-child{border-bottom:none;}
+  @media(max-width:860px){.wm-cat{grid-template-columns:1fr;gap:26px;padding:36px 0;}}
+  .wm-cat-tag{display:inline-block;font-size:11.5px;color:var(--bronze);border:1px solid var(--bronze-dim);padding:5px 12px;border-radius:999px;margin-bottom:18px;}
+  .wm-cat-title{font-family:'Cormorant Garamond',serif;font-size:28px;font-weight:600;color:var(--ink);line-height:1.15;}
+  .wm-cat-sub{font-size:14px;color:var(--ink-dim);margin-top:10px;line-height:1.6;}
+  .wm-cat-rows{display:flex;flex-direction:column;gap:22px;}
+  .wm-cat-row dt{font-size:12px;color:var(--bronze);margin-bottom:6px;letter-spacing:0.3px;}
+  .wm-cat-row dd{font-size:14.5px;color:var(--ink-dim);line-height:1.75;}
+  .wm-cat-row.rule dd{color:var(--ink);}
+  .wm-cat-lead{font-size:15px;color:var(--ink-dim);max-width:600px;margin-top:14px;line-height:1.7;}
 
-  /* ---- overlay section ---- */
-  .wm-overlay-bg{background:var(--bg-2);}
-  .wm-overlay-grid{display:grid;grid-template-columns:1fr 1fr;gap:64px;align-items:start;margin-top:0;}
-  @media(max-width:900px){.wm-overlay-grid{grid-template-columns:1fr;gap:40px;}}
-  .wm-feature-row{display:flex;gap:16px;margin-top:26px;}
-  .wm-feature-icon{
-    flex:none;width:38px;height:38px;border-radius:8px;
-    border:1px solid var(--bronze-dim);
-    display:flex;align-items:center;justify-content:center;
-  }
-  .wm-feature-icon svg{stroke:var(--bronze);}
-  .wm-feature-title{font-size:15px;color:var(--ink);font-weight:600;margin-bottom:5px;}
-  .wm-feature-desc{font-size:13.5px;color:var(--ink-dim);line-height:1.65;}
-  .wm-sim-card{border:1px solid var(--line);border-radius:6px;padding:30px;background:var(--bg-3);}
-  .wm-sim-head{display:flex;justify-content:space-between;align-items:center;padding-bottom:18px;border-bottom:1px solid var(--line);margin-bottom:24px;}
-  .wm-sim-label{font-size:12px;color:var(--ink-dim);}
-  .wm-sim-status{display:flex;align-items:center;gap:7px;font-size:12px;color:#5FAE8C;}
-  .wm-sim-dot{width:7px;height:7px;border-radius:50%;background:#5FAE8C;animation:pulse 1.8s ease-in-out infinite;}
-  @keyframes pulse{0%,100%{opacity:1;}50%{opacity:0.35;}}
-  .wm-bar-row{margin-bottom:22px;}
-  .wm-bar-top{display:flex;justify-content:space-between;font-size:12.5px;color:var(--ink-dim);margin-bottom:8px;}
-  .wm-bar-top strong{font-weight:700;}
-  .wm-bar-track{width:100%;height:7px;border-radius:4px;background:rgba(255,255,255,0.06);overflow:hidden;}
-  .wm-bar-fill{height:100%;border-radius:4px;}
-  .wm-note{margin-top:22px;padding:16px;border-radius:6px;background:rgba(255,255,255,0.03);border:1px solid var(--line);font-size:12.5px;color:var(--ink-dim);line-height:1.6;}
-  .wm-note strong{color:var(--ink);display:block;margin-bottom:4px;}
+  /* ---- learning centre ---- */
+  .wm-learn{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:56px;align-items:start;}
+  @media(max-width:900px){.wm-learn{grid-template-columns:1fr;gap:36px;}}
+  .wm-course{border:1px solid var(--bronze-dim);border-radius:8px;padding:34px;background:var(--bg-2);}
+  .wm-course-label{font-size:12px;color:var(--bronze);margin-bottom:12px;}
+  .wm-course-title{font-family:'Cormorant Garamond',serif;font-size:26px;font-weight:600;color:var(--ink);line-height:1.2;}
+  .wm-course-desc{font-size:13.5px;color:var(--ink-dim);line-height:1.7;margin-top:12px;}
+  .wm-res-grid{display:grid;grid-template-columns:1fr 1fr;gap:18px;}
+  @media(max-width:560px){.wm-res-grid{grid-template-columns:1fr;}}
+  .wm-res{border:1px solid var(--line);border-radius:6px;padding:24px;display:flex;align-items:center;gap:16px;transition:border-color .3s ease;}
+  .wm-res:hover{border-color:var(--bronze-dim);}
+  .wm-res svg{flex:none;stroke:var(--bronze);}
+  .wm-res span{font-size:14.5px;color:var(--ink);line-height:1.4;}
 
-  /* ---- process (real sequence, numbered) ---- */
-  .wm-process{display:grid;grid-template-columns:repeat(4,1fr);gap:24px;margin-top:56px;}
-  @media(max-width:900px){.wm-process{grid-template-columns:1fr 1fr;}}
-  @media(max-width:560px){.wm-process{grid-template-columns:1fr;}}
-  .wm-step{border-top:1px solid var(--line);padding-top:22px;}
-  .wm-step-num{font-family:'Cormorant Garamond',serif;font-size:34px;color:var(--bronze-dim);margin-bottom:14px;}
-  .wm-step-title{font-size:15px;color:var(--ink);font-weight:600;margin-bottom:8px;}
-  .wm-step-desc{font-size:13px;color:var(--ink-dim);line-height:1.65;}
+  /* ---- newsletter ---- */
+  .wm-news{display:flex;align-items:center;justify-content:space-between;gap:36px;flex-wrap:wrap;border:1px solid var(--line);border-radius:8px;padding:40px;}
+  .wm-news-title{font-family:'Cormorant Garamond',serif;font-size:26px;font-weight:600;color:var(--ink);}
+  .wm-news-item{display:flex;align-items:center;gap:12px;margin-top:14px;font-size:14.5px;color:var(--ink-dim);}
+  .wm-news-item svg{flex:none;stroke:var(--bronze);}
+  .wm-disclaimer{font-size:12px;color:var(--ink-faint);line-height:1.7;max-width:760px;}
 
   /* ---- faq ---- */
   .wm-faq{max-width:760px;margin-top:50px;}
@@ -259,6 +213,7 @@
   @media(max-width:640px){.wm-contact-card{padding:32px 26px;}}
   .wm-form-row{display:grid;grid-template-columns:1fr 1fr;gap:18px;margin-bottom:18px;}
   @media(max-width:560px){.wm-form-row{grid-template-columns:1fr;}}
+  .wm-form-row .wm-field{margin-bottom:0;}
   .wm-field label{display:block;font-size:12.5px;color:var(--ink-dim);margin-bottom:8px;}
   .wm-field input, .wm-field select, .wm-field textarea{
     width:100%;background:var(--bg);border:1px solid var(--line);border-radius:4px;
@@ -270,6 +225,17 @@
   .wm-field{margin-bottom:18px;}
   .wm-form-submit{width:100%;margin-top:6px;}
   .wm-form-submit .reveal-clip{width:100%;text-align:center;}
+  .wm-form-submit button:disabled{cursor:progress;opacity:.7;}
+  .wm-hp{position:absolute!important;left:-9999px;width:1px;height:1px;overflow:hidden;opacity:0;}
+  .wm-form-status{
+    display:none;margin-top:18px;padding:14px 16px;border-radius:6px;
+    font-size:13px;line-height:1.6;border:1px solid var(--line);
+  }
+  .wm-form-status.show{display:block;}
+  .wm-form-status.ok{color:#5FAE8C;border-color:rgba(95,174,140,0.45);background:rgba(95,174,140,0.07);}
+  .wm-form-status.err{color:#D9806B;border-color:rgba(180,85,63,0.55);background:rgba(180,85,63,0.08);}
+  .wm-form-status.info{color:var(--ink-dim);}
+  .wm-form-status a{color:var(--bronze);border-bottom:1px solid var(--bronze-dim);}
 
   /* ---- footer ---- */
   .wm-footer-section{padding:60px 0 0;border-top:1px solid var(--line);background:var(--bg-3);}
@@ -288,10 +254,10 @@
       <div class="mark-text"><span class="mark-rsyn">RSYN</span> <span class="mark-commercial">COMMERCIAL</span></div>
     </a>
     <nav class="nav-mobile-hide">
-      <a href="#overview">Overview</a>
-      <a href="#mandates">Mandates</a>
-      <a href="#overlay">Risk overlay</a>
-      <a href="#process">Process</a>
+      <a href="#edge">Our edge</a>
+      <a href="#research">Research</a>
+      <a href="#learning">Learning Centre</a>
+      <a href="#newsletter">Newsletter</a>
       <a href="#faq">FAQ</a>
       <a href="index.html" class="nav-home-btn">Back to RSYN Commercial</a>
     </nav>
@@ -304,10 +270,10 @@
 <div class="mobile-nav-backdrop" id="mobileNavBackdrop"></div>
 <nav class="mobile-nav" id="mobileNav">
   <button class="mobile-nav-close" id="mobileNavClose" aria-label="Close menu">&times;</button>
-  <a href="#overview">Overview</a>
-  <a href="#mandates">Mandates</a>
-  <a href="#overlay">Risk overlay</a>
-  <a href="#process">Process</a>
+  <a href="#edge">Our edge</a>
+  <a href="#research">Research</a>
+  <a href="#learning">Learning Centre</a>
+  <a href="#newsletter">Newsletter</a>
   <a href="#faq">FAQ</a>
   <a href="index.html">Back to RSYN Commercial</a>
 </nav>
@@ -317,11 +283,11 @@
   <div class="wrap">
     <div class="wm-hero-inner">
       <div class="wm-badge">
-        <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2l8 4v6c0 5-3.5 8.5-8 10-4.5-1.5-8-5-8-10V6l8-4z"/></svg>
-        Discretionary mandates &amp; institutional risk solutions
+        <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2l8 4v6c0 5-3.5 8.5-8 10-4.5-1.5-8-5-8-10V6l8-4z"/></svg>
+        Equity research &amp; wealth management
       </div>
       <h1 class="wm-h1">Preserve capital.<br><em>Engineer generational growth.</em></h1>
-      <p class="wm-sub">Step back from daily market complexity. Our private wealth solutions combine disciplined institutional strategy, quantitative downside protection, and portfolios structured around your family's long-term objectives.</p>
+      <p class="wm-sub">Fundamentals tell us what to buy; technical analysis tells us when. We pair rigorous valuation and precise timing with ruthless risk mitigation, to compound capital through full market cycles.</p>
       <div class="wm-hero-cta">
         <a href="#contact" class="btn-primary">
           <span class="reveal-clip">
@@ -329,154 +295,121 @@
             <span class="reveal-text">Book a private consultation</span>
           </span>
         </a>
-        <a href="#mandates" class="btn-outline">Explore mandates</a>
+        <a href="#research" class="btn-outline">Explore our research</a>
       </div>
       <div class="wm-metrics">
-        <div><div class="wm-metric-val">360°</div><div class="wm-metric-label">Holistic wealth coverage</div></div>
-        <div><div class="wm-metric-val">Rule-based</div><div class="wm-metric-label">Algorithmic risk overlay</div></div>
-        <div><div class="wm-metric-val">Tailored</div><div class="wm-metric-label">CIO-guided portfolios</div></div>
-        <div><div class="wm-metric-val">Global</div><div class="wm-metric-label">Multi-asset allocation</div></div>
+        <div><div class="wm-metric-val">Fundamental</div><div class="wm-metric-label">Valuation-led selection</div></div>
+        <div><div class="wm-metric-val">Technical</div><div class="wm-metric-label">Multi-timeframe timing</div></div>
+        <div><div class="wm-metric-val">Risk-first</div><div class="wm-metric-label">Drawdown discipline</div></div>
+        <div><div class="wm-metric-val">Full-cycle</div><div class="wm-metric-label">Patient compounding</div></div>
       </div>
     </div>
   </div>
 </section>
 
-<section class="sec-pad" id="overview">
+<section class="sec-pad" id="edge">
   <div class="wrap">
-    <div class="sec-label">Philosophy &amp; scope</div>
-    <div class="sec-head">Looking beyond conventional asset management</div>
-    <p class="sec-intro">Asset management seeks short-term market performance. Wealth management designs a lasting structure for your capital, your liquidity, and what you eventually pass on.</p>
+    <div class="sec-label">How we think</div>
+    <div class="sec-head">Our Analytical Edge: A Disciplined Synthesis</div>
 
-    <div class="wm-compare">
-      <div class="wm-card">
+    <div class="wm-pillars">
+      <div class="wm-pillar">
+        <div class="wm-pillar-icon"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="12" y1="3" x2="12" y2="21"/><path d="M5 7h14"/><path d="M5 7l-3 7a3.5 3.5 0 006 0z"/><path d="M19 7l-3 7a3.5 3.5 0 006 0z"/><line x1="8" y1="21" x2="16" y2="21"/></svg></div>
+        <div class="wm-pillar-title">Macro &amp; Fundamental Valuation</div>
+        <p class="wm-pillar-desc">We dissect balance sheets, free cash flows, enterprise value, and global macroeconomic liquidity cycles. We seek fundamentally resilient companies with wide economic moats and asymmetric upside potential, avoiding overleveraged noise.</p>
+      </div>
+      <div class="wm-pillar">
+        <div class="wm-pillar-icon"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="3 17 9 11 13 15 21 6"/><polyline points="15 6 21 6 21 12"/></svg></div>
+        <div class="wm-pillar-title">Precision Technical Framework</div>
+        <p class="wm-pillar-desc">Fundamentals tell us what to buy; technical analysis tells us when. Utilizing multi-timeframe price action, key liquidity zones, moving averages, and structural retracement models, we systematically eliminate emotional timing and identify high-conviction entries.</p>
+      </div>
+      <div class="wm-pillar">
+        <div class="wm-pillar-icon"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2l8 4v6c0 5-3.5 8.5-8 10-4.5-1.5-8-5-8-10V6l8-4z"/></svg></div>
+        <div class="wm-pillar-title">Long-Term Capital Compounding</div>
+        <p class="wm-pillar-desc">True wealth generation is not built on short-term market speculation. By marrying ruthless risk mitigation with cyclical patience, our objective is simple: to safeguard capital against drawdowns while engineering consistent, superior risk-adjusted compounding across full market cycles.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="sec-pad wm-bg2" id="research">
+  <div class="wrap">
+    <div class="sec-label">Equity research &amp; coverage</div>
+    <div class="sec-head">Our Equity Research &amp; Coverage Architecture</div>
+    <p class="wm-cat-lead">To ensure absolute discipline, transparency, and asymmetric risk management across dynamic market cycles, our equity research is structured into three dedicated strategic categories.</p>
+
+    <div class="wm-cats">
+      <article class="wm-cat">
         <div>
-          <div class="wm-card-title">Asset management</div>
-          <p class="wm-card-desc">Focused on direct portfolio execution and capital appreciation across individual asset vehicles.</p>
-          <ul class="wm-check-list">
-            <li><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg> Security selection &amp; active trading execution</li>
-            <li><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg> Benchmark-relative performance monitoring</li>
-            <li><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg> Direct exposure to equities, fixed income &amp; funds</li>
-          </ul>
+          <span class="wm-cat-tag">Category 1</span>
+          <h3 class="wm-cat-title">Top Picked Stocks</h3>
+          <p class="wm-cat-sub">Core Long-Term Compounders</p>
         </div>
-        <div class="wm-card-foot">Execution focus: capital alpha</div>
-      </div>
+        <dl class="wm-cat-rows">
+          <div class="wm-cat-row"><dt>Strategic Focus</dt><dd>Exceptional market leaders selected for resilient, multi-year capital compounding.</dd></div>
+          <div class="wm-cat-row"><dt>Execution &amp; Updates</dt><dd>Re-evaluated and updated on a regular schedule: every weekend and mid-week.</dd></div>
+          <div class="wm-cat-row rule"><dt>Buy Zone Discipline</dt><dd>A definitive Buy Zone is established only after completing rigorous fundamental valuation.</dd></div>
+        </dl>
+      </article>
 
-      <div class="wm-card highlight">
-        <div class="wm-card-tag">Holistic mandate</div>
+      <article class="wm-cat">
         <div>
-          <div class="wm-card-title">Wealth management</div>
-          <p class="wm-card-desc">A fiduciary framework orchestrating legal structure, succession, tax posture, and capital safeguarding across market cycles.</p>
-          <ul class="wm-check-list">
-            <li><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg> Generational wealth transfer &amp; estate architecture</li>
-            <li><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg> Cross-border risk &amp; liquidity management</li>
-            <li><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg> Integration with legal &amp; tax counsel</li>
-          </ul>
+          <span class="wm-cat-tag">Category 2</span>
+          <h3 class="wm-cat-title">Watchlist Stocks</h3>
+          <p class="wm-cat-sub">Tactical &amp; High-Momentum Setups</p>
         </div>
-        <div class="wm-card-foot">Enterprise focus: total wealth preservation</div>
+        <dl class="wm-cat-rows">
+          <div class="wm-cat-row"><dt>Strategic Focus</dt><dd>Equities demonstrating constructive technical structures and short-term relative strength.</dd></div>
+          <div class="wm-cat-row"><dt>Operational Rule</dt><dd>The Watchlist functions as an active surveillance pipeline. Tagging an asset as &ldquo;Watchlist&rdquo; indicates that our models anticipate near-term outperformance, signaling an alert for technical inflection points.</dd></div>
+          <div class="wm-cat-row rule"><dt>Execution Boundary</dt><dd>A Watchlist designation is strictly an observational filter, not an active buy signal, until defined breakout and volume confirmation parameters are verified.</dd></div>
+        </dl>
+      </article>
+
+      <article class="wm-cat">
+        <div>
+          <span class="wm-cat-tag">Category 3</span>
+          <h3 class="wm-cat-title">Safe Havens</h3>
+          <p class="wm-cat-sub">Downside Protection &amp; Capital Preservation</p>
+        </div>
+        <dl class="wm-cat-rows">
+          <div class="wm-cat-row"><dt>Strategic Focus</dt><dd>Defensive, cycle-agnostic assets engineered to retain value and protect portfolio purchasing power during broad market drawdowns.</dd></div>
+          <div class="wm-cat-row"><dt>Cyclical Rationale</dt><dd>While long-term bull markets generate exceptional compounding, structural market cycles inevitably experience macro corrections. Preemptive capital allocation into Safe Havens shields client portfolios from drawdown fatigue.</dd></div>
+          <div class="wm-cat-row rule"><dt>Strategic Liquidity (Dry Powder)</dt><dd>Preserving capital during corrective phases ensures liquidity remains intact, allowing strategic, aggressive reallocation into premier equities at generational valuation troughs once market bottoms are established.</dd></div>
+        </dl>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section class="sec-pad" id="learning">
+  <div class="wrap">
+    <div class="sec-label">Education &amp; resources</div>
+    <div class="sec-head">The Learning Centre</div>
+    <div class="wm-learn" style="margin-top:56px;">
+      <div class="wm-course">
+        <div class="wm-pillar-icon"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polygon points="12 3 2 8 12 13 22 8 12 3"/><path d="M6 10.5V16c0 1.5 3 3 6 3s6-1.5 6-3v-5.5"/></svg></div>
+        <div class="wm-course-label">Course</div>
+        <div class="wm-course-title">Elliott Wave Theory Course</div>
+      </div>
+      <div class="wm-res-grid">
+        <div class="wm-res"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h6a3 3 0 013 3v13a2 2 0 00-2-2H4z"/><path d="M20 4h-6a3 3 0 00-3 3v13a2 2 0 012-2h7z"/></svg><span>Fundamental Valuation Analysis</span></div>
+        <div class="wm-res"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 3H6a2 2 0 00-2 2v14a2 2 0 002 2h12a2 2 0 002-2V9z"/><polyline points="14 3 14 9 20 9"/><line x1="8" y1="14" x2="16" y2="14"/><line x1="8" y1="18" x2="13" y2="18"/></svg><span>Equity Briefs</span></div>
+        <div class="wm-res"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="22 12 18 12 15 21 9 3 6 12 2 12"/></svg><span>Money Flow Research</span></div>
+        <div class="wm-res"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="2"/><line x1="8" y1="17" x2="8" y2="12"/><line x1="12" y1="17" x2="12" y2="7"/><line x1="16" y1="17" x2="16" y2="14"/></svg><span>Infographics</span></div>
       </div>
     </div>
   </div>
 </section>
 
-<section class="sec-pad" id="mandates">
+<section class="sec-pad wm-bg2" id="newsletter">
   <div class="wrap">
-    <div class="sec-label">Portfolio solutions</div>
-    <div class="sec-head">Discretionary investment mandates</div>
-    <p class="sec-intro">Day-to-day tactical decisions sit with dedicated portfolio managers, operating inside a risk profile and return objective you define up front.</p>
-
-    <div class="wm-mandates">
-      <div class="wm-mandate-card">
-        <div class="wm-mandate-title">Global diversified</div>
-        <p class="wm-mandate-desc">Multi-asset allocation across international equities, sovereign debt, commodities, and cash equivalents for balanced long-term appreciation.</p>
-        <span class="wm-mandate-tag">Balanced &amp; dynamic risk →</span>
-      </div>
-      <div class="wm-mandate-card">
-        <div class="wm-mandate-title">ESG &amp; secular megatrends</div>
-        <p class="wm-mandate-desc">Focused on high-governance companies shaping secular growth — energy transition, digital infrastructure, and sustainable development.</p>
-        <span class="wm-mandate-tag">Sustainable growth →</span>
-      </div>
-      <div class="wm-mandate-card">
-        <div class="wm-mandate-title">Bespoke CIO solutions</div>
-        <p class="wm-mandate-desc">Custom-engineered portfolios structured directly with our Chief Investment Office, adapted to liquidity milestones and alternative assets.</p>
-        <span class="wm-mandate-tag">Ultra-high net worth →</span>
-      </div>
-    </div>
-  </div>
-</section>
-
-<section class="sec-pad wm-overlay-bg" id="overlay">
-  <div class="wrap">
-    <div class="wm-overlay-grid">
+    <div class="wm-news">
       <div>
-        <div class="sec-label">Institutional engineering</div>
-        <div class="sec-head">Overlay management: rule-based downside and FX protection</div>
-        <p class="sec-intro">Severe drawdowns destroy compounding. We deploy quantitative overlay mechanisms that dynamically protect lower valuation limits, hedging risk budgets without liquidating your underlying core holdings.</p>
-
-        <div class="wm-feature-row">
-          <div class="wm-feature-icon"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2l8 4v6c0 5-3.5 8.5-8 10-4.5-1.5-8-5-8-10V6l8-4z"/></svg></div>
-          <div>
-            <div class="wm-feature-title">Downside floor protection</div>
-            <div class="wm-feature-desc">Defending established capital limits through anti-cyclical risk-budget allocation during severe equity and credit contractions.</div>
-          </div>
-        </div>
-        <div class="wm-feature-row">
-          <div class="wm-feature-icon"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="23 4 23 10 17 10"/><polyline points="1 20 1 14 7 14"/><path d="M3.51 9a9 9 0 0114.85-3.36L23 10M1 14l4.64 4.36A9 9 0 0020.49 15"/></svg></div>
-          <div>
-            <div class="wm-feature-title">Currency (FX) overlay</div>
-            <div class="wm-feature-desc">Mitigating currency volatility across global assets via rule-based forwards and option collars, reducing carry drag.</div>
-          </div>
-        </div>
+        <div class="sec-label" style="margin-bottom:10px;">Stay informed</div>
+        <div class="wm-news-title">Newsletter</div>
+        <div class="wm-news-item"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="18" rx="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg><span>The Weekly Earnings Calendar</span></div>
       </div>
-
-      <div class="wm-sim-card">
-        <div class="wm-sim-head">
-          <span class="wm-sim-label">Drawdown simulation — market stress</span>
-          <span class="wm-sim-status"><span class="wm-sim-dot"></span>Protected</span>
-        </div>
-        <div class="wm-bar-row">
-          <div class="wm-bar-top"><span>Traditional unhedged portfolio</span><strong style="color:var(--risk);">-13.65%</strong></div>
-          <div class="wm-bar-track"><div class="wm-bar-fill" style="width:45%;background:var(--risk);"></div></div>
-        </div>
-        <div class="wm-bar-row">
-          <div class="wm-bar-top"><span>Portfolio with risk overlay</span><strong style="color:var(--bronze);">-6.23%</strong></div>
-          <div class="wm-bar-track"><div class="wm-bar-fill" style="width:82%;background:var(--bronze);"></div></div>
-        </div>
-        <div class="wm-note">
-          <strong>Institutional benefit</strong>
-          Tactical signals avoid expensive full hedges, preserving upside participation while guarding your liquidity floor.
-        </div>
-      </div>
-    </div>
-  </div>
-</section>
-
-<section class="sec-pad" id="process">
-  <div class="wrap">
-    <div class="sec-label">Client journey</div>
-    <div class="sec-head">A disciplined, four-stage framework</div>
-    <p class="sec-intro">Every engagement is characterized by rigorous discretion, transparent governance, and systematic execution.</p>
-
-    <div class="wm-process">
-      <div class="wm-step">
-        <div class="wm-step-num">01</div>
-        <div class="wm-step-title">Discovery &amp; profiling</div>
-        <div class="wm-step-desc">In-depth evaluation of objectives, risk appetite, liquidity horizon, and jurisdictional tax considerations.</div>
-      </div>
-      <div class="wm-step">
-        <div class="wm-step-num">02</div>
-        <div class="wm-step-title">Investment manifesto</div>
-        <div class="wm-step-desc">Drafting strategic asset allocation and overlay limits together with our portfolio engineers.</div>
-      </div>
-      <div class="wm-step">
-        <div class="wm-step-num">03</div>
-        <div class="wm-step-title">Discretionary execution</div>
-        <div class="wm-step-desc">Execution across tier-1 custodians and prime platforms, in full alignment with the agreed mandate.</div>
-      </div>
-      <div class="wm-step">
-        <div class="wm-step-num">04</div>
-        <div class="wm-step-title">Continuous monitoring</div>
-        <div class="wm-step-desc">Dynamic rebalancing, risk-budget audits, and regular institutional performance reporting.</div>
-      </div>
+      <a href="#contact" class="btn-outline">Subscribe via the form below</a>
     </div>
   </div>
 </section>
@@ -488,16 +421,16 @@
 
     <div class="wm-faq">
       <details class="wm-faq-item">
-        <summary>What distinguishes a discretionary mandate from advisory services?<svg class="chev" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"></polyline></svg></summary>
-        <p>Under an advisory model, you review and approve every transaction individually. Under a discretionary mandate, our portfolio managers act on your behalf within strictly pre-approved parameters, capturing opportunities without consuming your time.</p>
+        <summary>How often is the Top Picked list reviewed?<svg class="chev" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"></polyline></svg></summary>
+        <p>Top Picked Stocks are re-evaluated and updated on a regular schedule, every weekend and mid-week. A definitive Buy Zone is established only after rigorous fundamental valuation is complete.</p>
       </details>
       <details class="wm-faq-item">
-        <summary>How does the risk overlay protect against severe drawdowns?<svg class="chev" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"></polyline></svg></summary>
-        <p>When market indicators signal elevated systemic risk, protective derivative hedges are triggered in an overlay sub-segment — defending the portfolio's lower bound without liquidating core holdings.</p>
+        <summary>Is a Watchlist stock a buy recommendation?<svg class="chev" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"></polyline></svg></summary>
+        <p>No. A Watchlist designation is strictly an observational filter, not an active buy signal, until the defined breakout and volume confirmation parameters are verified.</p>
       </details>
       <details class="wm-faq-item">
-        <summary>Can mandates be adapted as family or business circumstances evolve?<svg class="chev" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"></polyline></svg></summary>
-        <p>Yes. Mandates are fully modular — at periodic reviews or milestone life events, allocations and liquidity parameters are recalibrated to meet new requirements.</p>
+        <summary>Why hold Safe Havens during a bull market?<svg class="chev" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"></polyline></svg></summary>
+        <p>Structural market cycles inevitably experience macro corrections. Preemptive allocation into Safe Havens protects purchasing power in drawdowns and keeps dry powder available to reallocate into premier equities once market bottoms are established.</p>
       </details>
     </div>
   </div>
@@ -508,50 +441,59 @@
     <div style="text-align:center;">
       <div class="sec-label" style="justify-content:center;">Confidential engagement</div>
       <div class="sec-head" style="margin:0 auto;">Initiate a private consultation</div>
-      <p class="sec-intro" style="margin-left:auto;margin-right:auto;">Discuss liquidity, succession, and portfolio engineering with our senior wealth specialists.</p>
+      <p class="sec-intro" style="margin-left:auto;margin-right:auto;">Speak with our wealth specialists about research coverage, learning resources, and portfolio discipline.</p>
     </div>
 
     <div class="wm-contact-card">
-      <form onsubmit="event.preventDefault(); alert('Inquiry received — a senior advisor will be in touch confidentially.');">
+      <form id="wmForm" novalidate>
         <div class="wm-form-row">
           <div class="wm-field">
-            <label>Full legal name</label>
-            <input type="text" required placeholder="Your full name">
+            <label for="wmName">Full legal name</label>
+            <input type="text" id="wmName" name="name" required autocomplete="name" placeholder="Your full name">
           </div>
           <div class="wm-field">
-            <label>Corporate email or direct phone</label>
-            <input type="text" required placeholder="you@company.com">
+            <label for="wmContact">Corporate email or direct phone</label>
+            <input type="text" id="wmContact" name="contact" required autocomplete="email" placeholder="you@company.com">
           </div>
         </div>
         <div class="wm-field">
-          <label>Primary area of interest</label>
-          <select>
-            <option>Full discretionary portfolio mandate</option>
-            <option>Risk &amp; FX overlay protection</option>
-            <option>Family office &amp; succession planning</option>
-            <option>ESG &amp; secular megatrends</option>
+          <label for="wmInterest">Primary area of interest</label>
+          <select id="wmInterest" name="interest">
+            <option>Top Picked Stocks research</option>
+            <option>Watchlist &amp; Safe Havens coverage</option>
+            <option>Learning Centre &amp; Elliott Wave course</option>
+            <option>Newsletter &ndash; Weekly Earnings Calendar</option>
           </select>
         </div>
         <div class="wm-field">
-          <label>Investment horizon &amp; scope (optional)</label>
-          <textarea rows="3" placeholder="Asset classes, liquidity preferences, or specific objectives..."></textarea>
+          <label for="wmMessage">Investment horizon &amp; scope (optional)</label>
+          <textarea id="wmMessage" name="message" rows="3" placeholder="Asset classes, liquidity preferences, or specific objectives..."></textarea>
+        </div>
+        <!-- honeypot: real users never see or fill this -->
+        <div class="wm-hp" aria-hidden="true">
+          <label for="wmWebsite">Website</label>
+          <input type="text" id="wmWebsite" name="website" tabindex="-1" autocomplete="off">
         </div>
         <div class="wm-form-submit">
-          <button type="submit" class="btn-primary" style="width:100%;">
+          <button type="submit" class="btn-primary" id="wmSubmit" style="width:100%;">
             <span class="reveal-clip">
               <span class="reveal-spot"></span>
-              <span class="reveal-text">Request a confidential meeting</span>
+              <span class="reveal-text" id="wmSubmitText">Request a confidential meeting</span>
             </span>
           </button>
         </div>
+        <div class="wm-form-status" id="wmStatus" role="status" aria-live="polite"></div>
       </form>
     </div>
   </div>
 </section>
 
 <footer>
+  <div class="wrap">
+    <p class="wm-disclaimer" style="padding-bottom:18px;">The material on this page is provided for general information only and does not constitute investment advice or an offer to buy or sell any security.</p>
+  </div>
   <div class="wrap footer-inner">
-    <div>© RSYN Commercial L.L.C. All rights reserved.</div>
+    <div>&copy; RSYN Commercial L.L.C. All rights reserved.</div>
     <div>Private Wealth Management</div>
   </div>
 </footer>
@@ -599,6 +541,80 @@
     btn.addEventListener('mouseenter', (e) => { setSpot(e); spot.classList.add('active'); text.classList.add('spot-active'); });
     btn.addEventListener('mouseleave', (e) => { setSpot(e); spot.classList.remove('active'); text.classList.remove('spot-active'); });
   });
+
+  // ---- Contact form ----
+  // FORM_ENDPOINT: آدرس سرویس دریافت فرم (مثلاً Formspree: 'https://formspree.io/f/xxxxxxxx').
+  // اگر خالی باشد، فرم به‌صورت mailto به MAIL_TO باز می‌شود (نیازمند برنامه ایمیل روی دستگاه بازدیدکننده).
+  const FORM_ENDPOINT = '';
+  const MAIL_TO = 'info@rsynae.com';
+
+  const wmForm = document.getElementById('wmForm');
+  if (wmForm) {
+    const statusEl = document.getElementById('wmStatus');
+    const submitBtn = document.getElementById('wmSubmit');
+    const submitText = document.getElementById('wmSubmitText');
+    const idleLabel = submitText.textContent;
+
+    const showStatus = (type, html) => {
+      statusEl.className = 'wm-form-status show ' + type;
+      statusEl.innerHTML = html;
+    };
+    const setBusy = (busy) => {
+      submitBtn.disabled = busy;
+      submitText.textContent = busy ? 'Sending…' : idleLabel;
+    };
+
+    wmForm.addEventListener('submit', async (e) => {
+      e.preventDefault();
+      const data = {
+        name: wmForm.name.value.trim(),
+        contact: wmForm.contact.value.trim(),
+        interest: wmForm.interest.value,
+        message: wmForm.message.value.trim()
+      };
+
+      // honeypot: ربات‌ها پر می‌کنند؛ بی‌صدا موفق وانمود می‌کنیم
+      if (wmForm.website.value) {
+        showStatus('ok', 'Thank you. Your inquiry has been received.');
+        wmForm.reset();
+        return;
+      }
+      if (!data.name || !data.contact) {
+        showStatus('err', 'Please provide your full name and an email or phone number.');
+        return;
+      }
+
+      // حالت ۱: endpoint واقعی
+      if (FORM_ENDPOINT) {
+        setBusy(true);
+        try {
+          const res = await fetch(FORM_ENDPOINT, {
+            method: 'POST',
+            headers: {'Content-Type':'application/json', 'Accept':'application/json'},
+            body: JSON.stringify({...data, _subject: 'RSYN Wealth Management inquiry — ' + data.name})
+          });
+          if (!res.ok) throw new Error('HTTP ' + res.status);
+          showStatus('ok', 'Thank you. Your inquiry has been received and will be handled confidentially.');
+          wmForm.reset();
+        } catch (err) {
+          showStatus('err', 'We could not send your inquiry. Please try again, or email us directly at <a href="mailto:' + MAIL_TO + '">' + MAIL_TO + '</a>.');
+        } finally {
+          setBusy(false);
+        }
+        return;
+      }
+
+      // حالت ۲: fallback به mailto
+      const subject = 'Wealth Management inquiry — ' + data.name;
+      const body =
+        'Name: ' + data.name + '\n' +
+        'Contact: ' + data.contact + '\n' +
+        'Area of interest: ' + data.interest + '\n\n' +
+        (data.message ? 'Details:\n' + data.message + '\n' : '');
+      window.location.href = 'mailto:' + MAIL_TO + '?subject=' + encodeURIComponent(subject) + '&body=' + encodeURIComponent(body);
+      showStatus('info', 'Your email app should now open with the inquiry pre-filled. If it did not, write to <a href="mailto:' + MAIL_TO + '">' + MAIL_TO + '</a>.');
+    });
+  }
 </script>
 </body>
 </html>
